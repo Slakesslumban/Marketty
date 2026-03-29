@@ -1,0 +1,61 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.16/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.16",
+  "version": "1.0.0",
+  "id": "YOUR_BOT_APP_ID_HERE",
+  "packageName": "com.local.insightsbot",
+  "developer": {
+    "name": "Local AI Team",
+    "websiteUrl": "https://example.com",
+    "privacyUrl": "https://example.com/privacy",
+    "termsOfUseUrl": "https://example.com/terms"
+  },
+  "name": {
+    "short": "Insights Bot",
+    "full": "Local Insights AI Bot"
+  },
+  "description": {
+    "short": "AI-powered document insights and live data",
+    "full": "A fully local AI bot that answers questions from your documents, fetches live news, and exports PDF reports."
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "accentColor": "#1F4E79",
+  "bots": [
+    {
+      "botId": "YOUR_BOT_APP_ID_HERE",
+      "scopes": ["personal", "team", "groupchat"],
+      "isNotificationOnly": false,
+      "supportsCalling": false,
+      "supportsVideo": false,
+      "supportsFiles": false,
+      "commandLists": [
+        {
+          "scopes": ["personal", "team", "groupchat"],
+          "commands": [
+            {
+              "title": "help",
+              "description": "Show available commands and examples"
+            },
+            {
+              "title": "Ask the document",
+              "description": "Ask a question about your ingested PDF"
+            },
+            {
+              "title": "Latest news",
+              "description": "Get live news on any topic"
+            },
+            {
+              "title": "Export report",
+              "description": "Generate a PDF report from document insights"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "permissions": ["identity", "messageTeamMembers"],
+  "validDomains": []
+}
